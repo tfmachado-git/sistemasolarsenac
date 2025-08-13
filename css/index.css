@@ -1,0 +1,68 @@
+.body {
+    background-color: lightblue;
+}
+
+.menu {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.menu:hover {
+    color: orange;
+}
+
+.titulo-principal {
+    color: orange;
+    background-color: navy;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 48px;
+    text-align: center;
+}
+
+.subtitulo{
+    color:violet;
+    background-color: navy;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.titulo {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.texto {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.label {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.radio {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.label-radio {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.texto-area {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.botao {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.rodape {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: navy;
+    text-align: center;
+    border-style: solid;
+    border-width: 2 px;
+    border-color: violet;
+}
+
+.legenda {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: navy;
+}
